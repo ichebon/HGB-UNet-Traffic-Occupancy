@@ -1,0 +1,17 @@
+# data, weights and generated outputs (too large for git)
+data/
+camvid-master/
+checkpoints/
+camvid_models/
+*.pth
+*.pt
+resultat_EB-Unet/
+results/*
+!results/README.md
+*.zip
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env

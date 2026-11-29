@@ -1,0 +1,12 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+scipy
+pandas
+pillow
+matplotlib
+tqdm
+segmentation-models-pytorch>=0.4   # DeepLabv3+, HRNet (via timm) and SegFormer baselines
+timm
+fvcore                              # GMACs counting (optional)
+jupyter
